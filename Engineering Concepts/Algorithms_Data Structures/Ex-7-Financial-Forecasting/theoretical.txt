@@ -1,0 +1,22 @@
+1. What is Recursion?
+
+Answer
+
+Recursion is a technique in which a method calls itself until a stopping condition (base case) is reached.
+
+Example:
+
+5!
+
+5 × 4 × 3 × 2 × 1
+
+This can be calculated recursively.
+
+How to Optimize?
+
+Instead of recursion, we can use:
+
+Iteration (Loop)
+Dynamic Programming (Memoization)
+
+These methods avoid unnecessary recursive calls and reduce function call overhead.
