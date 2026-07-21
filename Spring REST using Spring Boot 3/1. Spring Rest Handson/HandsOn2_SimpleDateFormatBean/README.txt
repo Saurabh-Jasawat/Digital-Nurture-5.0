@@ -1,0 +1,1 @@
+Loads SimpleDateFormat bean from Spring XML.

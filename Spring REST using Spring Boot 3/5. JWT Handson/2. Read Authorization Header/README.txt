@@ -1,0 +1,1 @@
+Reads Basic Authorization header and decodes username:password.

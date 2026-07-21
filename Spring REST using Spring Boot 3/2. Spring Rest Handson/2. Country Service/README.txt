@@ -1,0 +1,1 @@
+GET /country returns India bean as JSON.
