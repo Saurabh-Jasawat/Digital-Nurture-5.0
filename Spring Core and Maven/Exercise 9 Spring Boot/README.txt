@@ -1,0 +1,1 @@
+Exercise 9: Basic Spring Boot project with Web, JPA, H2, Entity, Repository and REST Controller.

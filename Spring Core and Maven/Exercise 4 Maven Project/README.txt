@@ -1,0 +1,1 @@
+Exercise 4: Maven project with Spring Context, AOP, WebMVC and Compiler Plugin Java 1.8.
