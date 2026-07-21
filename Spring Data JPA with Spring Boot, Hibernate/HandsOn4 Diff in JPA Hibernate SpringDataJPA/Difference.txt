@@ -1,0 +1,25 @@
+JPA
+- Specification
+- Defines rules for ORM
+- No implementation
+
+Hibernate
+- ORM Framework
+- Implements JPA
+- Handles database operations
+
+Spring Data JPA
+- Built on top of JPA
+- Uses Hibernate internally
+- Reduces boilerplate code
+- Provides JpaRepository
+- Handles transactions easily
+
+Flow:
+Java Object
+   ↓
+Spring Data JPA
+   ↓
+Hibernate
+   ↓
+Database
