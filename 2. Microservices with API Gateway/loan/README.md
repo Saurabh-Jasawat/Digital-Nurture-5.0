@@ -1,0 +1,18 @@
+# Loan Microservice
+
+## Aim
+Independent Spring Boot REST Maven project.
+
+## Port
+8081
+
+## Endpoint
+GET http://localhost:8081/loans/123
+
+## Run
+1. Import as Existing Maven Project.
+2. Maven Update.
+3. Run LoanApplication.
+4. Open endpoint in browser/Postman.
+
+This project is independent and has its own pom.xml, resources and application class.
